@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minipiscinas Mónaco · poco lugar, misma sensación</title>
+  <meta name="description" content="Minipiscinas de fibra fabricadas en Argentina, en tres medidas: 270, 370 y 470. Showroom en Olivos. Probá cuál entra en tu espacio y cotizá por WhatsApp.">
+  <meta name="theme-color" content="#f5f1ea">
+  <link rel="preload" href="assets/fonts/libre-caslon-display-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Mónaco, inicio">MONACO</a>
+  <nav class="bar__nav" aria-label="Secciones">
+    <a href="#medidas">medidas</a>
+    <a href="#entra">¿entra?</a>
+    <a href="#showroom">showroom</a>
+  </nav>
+  <a class="btn btn--sm" href="https://wa.me/5491123008341?text=Hola%21%20Vi%20la%20web%20de%20M%C3%B3naco%20y%20quiero%20cotizar%20una%20minipiscina." data-wa>cotizar</a>
+</header>
+
+<main id="top">
+
+  <!-- PORTADA: la pantalla es la pileta, vista desde arriba -->
+  <section class="cover" aria-labelledby="h-hero">
+    <picture class="cover__ph">
+      <source media="(max-aspect-ratio: 1/1)" srcset="img/portada-m.jpg">
+      <img src="img/portada.jpg" width="1440" height="900" alt="Minipiscina Mónaco blanca en una terraza de noche, con farol encendido, plantas y los edificios de la ciudad detrás" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="cover__in">
+      <div class="cover__top">
+        <span class="brand brand--cover">MONACO</span>
+        <span class="cover__tag">minipiscinas de diseño · 270 · 370 · 470</span>
+      </div>
+      <div class="cover__body">
+        <h1 id="h-hero" class="display display--cover">Poco lugar,<br>misma sensación.</h1>
+        <div class="cover__foot">
+          <p class="lead">Minipiscinas de fibra fabricadas en Argentina, en tres medidas. Llegan listas para tu patio, tu terraza o tu jardín.</p>
+          <div class="actions">
+            <a class="btn" href="https://wa.me/5491123008341?text=Hola%21%20Vi%20la%20web%20de%20M%C3%B3naco%20y%20quiero%20cotizar%20una%20minipiscina." data-wa>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.1c.3 1.9 2.2 4.2 4.6 5l1.3-1.2 1.9.9-.4 1.6c-3.6.4-7.9-3.3-8.3-7l1.5-.6 1 1.8z"/></svg>
+              cotizar por WhatsApp
+            </a>
+            <a class="link" href="#medidas">ver las tres medidas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="proof">
+    <span><b>+300</b> minipiscinas entregadas en 3 años</span>
+    <span><b>55 años</b> haciendo piscinas</span>
+    <span>fabricadas en <b>Argentina</b></span>
+    <span>showroom en <b>Olivos</b></span>
+  </p>
+
+  <!-- MEDIDAS -->
+  <section class="medidas" id="medidas" aria-labelledby="h-medidas">
+    <div class="medidas__head">
+      <h2 id="h-medidas" class="h2">Tres medidas,<br>una misma idea.</h2>
+      <p class="body">Que el espacio no sea el límite. Las tres se dibujan acá a la misma escala: cada cuadro es de 50 cm.</p>
+    </div>
+
+    <div class="medidas__stage">
+      <div class="switch" role="radiogroup" aria-label="Elegí un modelo">
+        <button type="button" role="radio" aria-checked="false" data-pick="270">270</button>
+        <button type="button" role="radio" aria-checked="true" data-pick="370">370</button>
+        <button type="button" role="radio" aria-checked="false" data-pick="470">470</button>
+      </div>
+
+      <div class="plan">
+        <canvas class="water" data-water="plan" data-model="370" data-grid aria-hidden="true"></canvas>
+      </div>
+
+      <dl class="specs" aria-live="polite">
+        <div><dt>modelo</dt><dd class="specs__name">Mónaco <span data-spec="n">370</span></dd></div>
+        <div><dt>largo</dt><dd><span data-spec="L">3,70</span> m</dd></div>
+        <div><dt>ancho</dt><dd><span data-spec="W">2,06</span> m</dd></div>
+        <div><dt>interior</dt><dd><span data-spec="I">2,80 × 1,50</span> m</dd></div>
+        <div><dt>profundidad</dt><dd><span data-spec="D">70</span> cm</dd></div>
+        <div><dt>color</dt><dd>beige</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ¿ENTRA? -->
+  <section class="entra" id="entra" aria-labelledby="h-entra">
+    <div class="entra__text">
+      <h2 id="h-entra" class="h2">¿Entra en<br>tu espacio?</h2>
+      <p class="body">Medí el lugar donde la imaginás y cargalo acá. Te decimos qué Mónaco entra, dejando 50 cm alrededor para circular.</p>
+
+      <form class="calc" novalidate>
+        <label>largo del espacio
+          <span class="field"><input type="number" inputmode="decimal" min="1" max="30" step="0.1" value="5" data-in="a" aria-describedby="calc-msg"><i>m</i></span>
+        </label>
+        <label>ancho del espacio
+          <span class="field"><input type="number" inputmode="decimal" min="1" max="30" step="0.1" value="3.5" data-in="b" aria-describedby="calc-msg"><i>m</i></span>
+        </label>
+      </form>
+
+      <p class="calc__msg" id="calc-msg" aria-live="polite"></p>
+      <a class="btn" href="#" data-calc-wa>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.1c.3 1.9 2.2 4.2 4.6 5l1.3-1.2 1.9.9-.4 1.6c-3.6.4-7.9-3.3-8.3-7l1.5-.6 1 1.8z"/></svg>
+        mandar mis medidas
+      </a>
+    </div>
+
+    <figure class="entra__draw">
+      <svg class="patio" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="patio-t">
+        <title id="patio-t">Tu espacio dibujado a escala, con la Mónaco que entra.</title>
+        <defs>
+          <pattern id="baldosa" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" class="patio__joint"/></pattern>
+          <linearGradient id="agua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fdad6"/><stop offset="1" stop-color="#2f9fb3"/></linearGradient>
+        </defs>
+        <g data-patio></g>
+      </svg>
+    </figure>
+  </section>
+
+  <!-- CORTE: llega, se apoya, se llena -->
+  <section class="corte" aria-labelledby="h-corte">
+    <h2 id="h-corte" class="h2">Llega, se apoya,<br>se llena.</h2>
+
+    <figure class="corte__fig">
+      <svg viewBox="0 0 800 300" role="img" aria-labelledby="corte-t" class="corte__svg">
+        <title id="corte-t">Corte de una Mónaco apoyada sobre el piso, llenándose de agua hasta 70 centímetros.</title>
+        <defs>
+          <clipPath id="interior"><path d="M222 112 H578 V228 Q578 240 566 240 H234 Q222 240 222 228 Z"/></clipPath>
+          <linearGradient id="agua2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd3d0"/><stop offset="1" stop-color="#2a8fa6"/></linearGradient>
+        </defs>
+        <line x1="40" y1="252" x2="760" y2="252" class="c-ground"/>
+        <path d="M40 252 L60 270 M90 252 L110 270 M140 252 L160 270 M190 252 L210 270 M240 252 L260 270 M290 252 L310 270 M340 252 L360 270 M390 252 L410 270 M440 252 L460 270 M490 252 L510 270 M540 252 L560 270 M590 252 L610 270 M640 252 L660 270 M690 252 L710 270 M740 252 L760 270" class="c-hatch"/>
+        <g class="c-pool">
+          <path d="M206 96 H594 Q602 96 602 104 V244 Q602 252 594 252 H206 Q198 252 198 244 V104 Q198 96 206 96 Z" class="c-shell"/>
+          <path d="M222 112 H578 V228 Q578 240 566 240 H234 Q222 240 222 228 Z" class="c-in"/>
+          <g clip-path="url(#interior)">
+            <g class="c-water">
+              <path d="M200 132 Q250 124 300 132 T400 132 T500 132 T600 132 T700 132 T800 132 T900 132 V260 H200 Z" fill="url(#agua2)"/>
+            </g>
+          </g>
+        </g>
+        <g class="c-cota">
+          <line x1="640" y1="132" x2="640" y2="240"/>
+          <line x1="632" y1="132" x2="648" y2="132"/><line x1="632" y1="240" x2="648" y2="240"/>
+          <text x="656" y="192">70 cm</text>
+        </g>
+        <text x="400" y="290" class="c-label" text-anchor="middle">sin pozo · sin obra · sobre el piso que ya tenés</text>
+      </svg>
+    </figure>
+
+    <ol class="pasos">
+      <li><strong>La elegís.</strong> En el showroom o por WhatsApp, con las medidas de tu espacio.</li>
+      <li><strong>Te la llevamos.</strong> Llega entera de fábrica y la ubicamos donde va.</li>
+      <li><strong>La llenás.</strong> Y nosotros nos ocupamos del resto.</li>
+    </ol>
+  </section>
+
+  <!-- SHOWROOM -->
+  <section class="showroom" id="showroom" aria-labelledby="h-show">
+    <div class="showroom__water" aria-hidden="true"><canvas class="water" data-water="band" data-model="470" data-bleed></canvas></div>
+    <div class="showroom__card">
+      <h2 id="h-show" class="h2">Vení a verla<br>con agua.</h2>
+      <p class="body">Las tres medidas están armadas en el showroom, para que te des una idea real del tamaño antes de decidir.</p>
+      <p class="addr">Blas Parera 3375, Olivos<br><span>Buenos Aires</span></p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/5491123008341?text=Hola%21%20Quiero%20coordinar%20una%20visita%20al%20showroom%20de%20M%C3%B3naco." data-wa>coordinar visita</a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&query=Blas+Parera+3375+Olivos" target="_blank" rel="noopener">cómo llegar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section class="faq" aria-labelledby="h-faq">
+    <h2 id="h-faq" class="h2">Lo que todos<br>preguntan.</h2>
+    <div class="faq__list">
+      <details>
+        <summary>¿Hace falta obra?</summary>
+        <p>No. No se cava ni se construye: se apoya sobre una superficie firme y nivelada, como un patio, un deck o una terraza preparada para el peso del agua.</p>
+      </details>
+      <details>
+        <summary>¿Cuál me conviene?</summary>
+        <p>Depende del lugar que tengas. Probá el cálculo de más arriba o mandanos las medidas de tu espacio por WhatsApp y te asesoramos.</p>
+      </details>
+      <details>
+        <summary>¿Puedo verla antes de comprar?</summary>
+        <p>Sí. Las tres medidas están en el showroom de Olivos. Escribinos para coordinar la visita.</p>
+      </details>
+      <details>
+        <summary>¿Llegan a mi zona? ¿Hay cuotas?</summary>
+        <p>Consultanos por WhatsApp: te pasamos las promociones vigentes y el costo de envío a tu zona.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="brand brand--lg">MONACO</p>
+  <p class="foot__line">Minipiscinas de diseño · Blas Parera 3375, Olivos · <a href="https://www.instagram.com/minipiscinasmonaco/" target="_blank" rel="noopener">@minipiscinasmonaco</a></p>
+  <p class="foot__note">Muestra de diseño hecha por EM.CO® para Minipiscinas Mónaco. No es el sitio oficial.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5491123008341?text=Hola%21%20Vi%20la%20web%20de%20M%C3%B3naco%20y%20quiero%20cotizar%20una%20minipiscina." aria-label="Escribir por WhatsApp" data-wa>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.1c.3 1.9 2.2 4.2 4.6 5l1.3-1.2 1.9.9-.4 1.6c-3.6.4-7.9-3.3-8.3-7l1.5-.6 1 1.8z"/></svg>
+</a>
+
+<script src="water.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
