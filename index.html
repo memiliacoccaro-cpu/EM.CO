@@ -1,213 +1,198 @@
-<!DOCTYPE html>
-<html lang="es-AR">
+<!doctype html>
+<html lang="es-AR" data-rubro="negocio">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Minipiscinas Mónaco · poco lugar, misma sensación</title>
-  <meta name="description" content="Minipiscinas de fibra fabricadas en Argentina, en tres medidas: 270, 370 y 470. Showroom en Olivos. Probá cuál entra en tu espacio y cotizá por WhatsApp.">
-  <meta name="theme-color" content="#f5f1ea">
-  <link rel="preload" href="assets/fonts/libre-caslon-display-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <title>EM.CO® — estudio de diseño web</title>
+  <meta name="description" content="EM.CO® diseña y construye webs de una página para negocios que hoy viven en Instagram y WhatsApp. Precio cerrado, en tres semanas.">
+  <meta name="theme-color" content="#f4cf4a">
   <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="bar">
-  <a class="brand" href="#top" aria-label="Mónaco, inicio">MONACO</a>
-  <nav class="bar__nav" aria-label="Secciones">
-    <a href="#medidas">medidas</a>
-    <a href="#entra">¿entra?</a>
-    <a href="#showroom">showroom</a>
-  </nav>
-  <a class="btn btn--sm" href="https://wa.me/5491123008341?text=Hola%21%20Vi%20la%20web%20de%20M%C3%B3naco%20y%20quiero%20cotizar%20una%20minipiscina." data-wa>cotizar</a>
-</header>
+  <!-- PORTADA -->
+  <header class="hero field" id="inicio">
+    <div class="hero__top wrap">
+      <a class="wordmark" href="#inicio" aria-label="EM.CO, inicio">EM.CO<sup>®</sup></a>
+      <nav class="hero__nav" aria-label="Secciones">
+        <a href="#probala">Probala</a>
+        <a href="#metodo">Método</a>
+        <a href="#precio">Precio</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <a class="btn btn--small js-wa" href="https://wa.me/5493415773621" target="_blank" rel="noopener">Escribime</a>
+    </div>
 
-<main id="top">
-
-  <!-- PORTADA: la pantalla es la pileta, vista desde arriba -->
-  <section class="cover" aria-labelledby="h-hero">
-    <picture class="cover__ph">
-      <source media="(max-aspect-ratio: 1/1)" srcset="img/portada-m.jpg">
-      <img src="img/portada.jpg" width="1440" height="900" alt="Minipiscina Mónaco blanca en una terraza de noche, con farol encendido, plantas y los edificios de la ciudad detrás" fetchpriority="high" decoding="async">
-    </picture>
-    <div class="cover__in">
-      <div class="cover__top">
-        <span class="brand brand--cover">MONACO</span>
-        <span class="cover__tag">minipiscinas de diseño · 270 · 370 · 470</span>
+    <div class="hero__body wrap" id="contenido">
+      <div class="hero__copy">
+        <h1 class="hero__title" aria-live="polite">
+          <span class="line"><span>Webs para</span></span>
+          <span class="line"><span><span data-t="tu">tu negocio</span>.</span></span>
+        </h1>
+        <p class="hero__lead">Diseño y construyo webs de una página para negocios que hoy viven en Instagram y WhatsApp. Precio cerrado, lista en tres semanas.</p>
+        <div class="hero__actions">
+          <a class="btn js-wa" href="https://wa.me/5493415773621" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+        </div>
       </div>
-      <div class="cover__body">
-        <h1 id="h-hero" class="display display--cover">Poco lugar,<br>misma sensación.</h1>
-        <div class="cover__foot">
-          <p class="lead">Minipiscinas de fibra fabricadas en Argentina, en tres medidas. Llegan listas para tu patio, tu terraza o tu jardín.</p>
-          <div class="actions">
-            <a class="btn" href="https://wa.me/5491123008341?text=Hola%21%20Vi%20la%20web%20de%20M%C3%B3naco%20y%20quiero%20cotizar%20una%20minipiscina." data-wa>
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.1c.3 1.9 2.2 4.2 4.6 5l1.3-1.2 1.9.9-.4 1.6c-3.6.4-7.9-3.3-8.3-7l1.5-.6 1 1.8z"/></svg>
-              cotizar por WhatsApp
-            </a>
-            <a class="link" href="#medidas">ver las tres medidas</a>
+
+      <figure class="phone" aria-label="Así se vería tu web en el celular (ejemplo)" data-ui>
+        <div class="phone__screen">
+          <div class="mini" data-mini="phone"></div>
+        </div>
+      </figure>
+    </div>
+
+    <div class="carta wrap" role="group" aria-label="Elegí tu rubro">
+      <p class="carta__ask">¿Qué hacés? Elegí tu muestra:</p>
+      <div class="carta__chips" id="chips"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- DOLORES -->
+    <section class="pains wrap" id="dolores" aria-labelledby="pains-h">
+      <div class="pains__head">
+        <h2 id="pains-h">¿Te suena alguna?</h2>
+        <p class="pains__intro" data-t="lead">Tu trabajo es bueno y tu Instagram lo muestra. Pero nadie decide algo de miles de dólares desde un mensaje directo.</p>
+      </div>
+      <ol class="pains__list" id="pains"></ol>
+    </section>
+
+    <!-- QUÉ TIENE -->
+    <section class="has" id="incluye" aria-labelledby="has-h">
+      <div class="wrap">
+        <ul class="has__list" id="has">
+          <li class="has__row has__row--head"><h2 id="has-h">Lo que tiene tu web</h2></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROBALA -->
+    <section class="try field-soft" id="probala" aria-labelledby="try-h">
+      <div class="wrap">
+        <h2 id="try-h" class="try__h">Probala con tu nombre.</h2>
+        <label class="try__label" for="name">Nombre de tu negocio</label>
+        <div class="try__input" data-ui>
+          <input id="name" name="name" type="text" value="" placeholder="Tu negocio" autocomplete="organization" maxlength="40" spellcheck="false">
+        </div>
+        <div class="try__examples" aria-label="Ejemplos">
+          <button type="button" class="try__ex" data-ex></button>
+          <button type="button" class="try__ex" data-ex></button>
+          <button type="button" class="try__ex" data-ex></button>
+        </div>
+        <figure class="browser" aria-label="Tu web en la computadora (ejemplo)" data-ui>
+          <div class="browser__bar"><span class="browser__url" data-t="url">tunegocio.com</span></div>
+          <div class="mini mini--wide" data-mini="wide"></div>
+        </figure>
+        <p class="try__note">Es un boceto para que te imagines la tuya. La real sale de tus fotos, tus textos y tu forma de trabajar.</p>
+      </div>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="method field-ink" id="metodo" aria-labelledby="method-h">
+      <div class="wrap method__grid">
+        <div class="method__copy">
+          <h2 id="method-h">Tres semanas, sin sorpresas.</h2>
+          <p>Siempre el mismo recorrido. Sabés en qué paso estamos, qué necesito de vos y qué recibís al final de cada uno.</p>
+          <p class="method__fine">El plazo corre desde que recibo tu cuestionario y tu material.</p>
+        </div>
+        <div class="slip" aria-label="Recorrido del proyecto">
+          <p class="slip__title">EM.CO® · tu web</p>
+          <div class="slip__group">
+            <h3>Semana 1</h3>
+            <dl>
+              <div class="slip__row"><dt>Escuchar: cuestionario y charla corta</dt><dd>un resumen de tu negocio</dd></div>
+              <div class="slip__row"><dt>Ordenar: secciones, textos y fotos</dt><dd>el esqueleto para aprobar</dd></div>
+            </dl>
+          </div>
+          <div class="slip__group">
+            <h3>Semana 2</h3>
+            <dl>
+              <div class="slip__row"><dt>Diseñar: la web funcionando</dt><dd>un link para verla en tu celular</dd></div>
+              <div class="slip__row"><dt>Ajustar, con tus comentarios</dt><dd>2 rondas</dd></div>
+            </dl>
+          </div>
+          <div class="slip__group">
+            <h3>Semana 3</h3>
+            <dl>
+              <div class="slip__row"><dt>Lanzar: dominio, WhatsApp y formulario</dt><dd>tu web online</dd></div>
+              <div class="slip__row"><dt>Aprender a usarla</dt><dd>una guía corta</dd></div>
+            </dl>
+          </div>
+          <p class="slip__total"><span>Tu web, publicada</span><span>3 semanas</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRECIO -->
+    <section class="price field" id="precio" aria-labelledby="price-h">
+      <div class="wrap">
+        <h2 id="price-h" class="price__line">
+          Tu web, desde <span class="price__tag">USD 250</span>.
+        </h2>
+        <div class="price__grid">
+          <div class="price__inc">
+            <p class="price__lead">Por ser tu primera web, arranca en USD 250. El número final depende de lo que necesites y te lo paso cerrado antes de empezar, sin letra chica. Incluye:</p>
+            <ul class="price__list">
+              <li>Hasta 6 secciones</li>
+              <li data-t="portfolio">Hasta 10 trabajos con su ficha</li>
+              <li>Textos trabajados juntos</li>
+              <li>WhatsApp y formulario</li>
+              <li>Versión para celular y compu</li>
+              <li>Publicación con tu dominio</li>
+              <li>2 rondas de ajustes</li>
+              <li>El primer mes de mantenimiento</li>
+            </ul>
+          </div>
+          <div class="price__side">
+            <p><strong>Mantenimiento opcional, USD 25 por mes</strong>, sin permanencia: hosting y seguridad, hasta 3 cambios chicos por mes, respuesta en 48 horas hábiles. Si lo das de baja, te entrego los archivos.</p>
+            <p><strong>Forma de pago:</strong> 50% para reservar el lugar, 50% al aprobar la versión final. En dólares, o en pesos al cambio del día. El dominio va a tu nombre y se paga aparte.</p>
+            <a class="btn btn--ink js-wa" href="https://wa.me/5493415773621" target="_blank" rel="noopener">Quiero la mía</a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <p class="proof">
-    <span><b>+300</b> minipiscinas entregadas en 3 años</span>
-    <span><b>55 años</b> haciendo piscinas</span>
-    <span>fabricadas en <b>Argentina</b></span>
-    <span>showroom en <b>Olivos</b></span>
-  </p>
+    <!-- PREGUNTAS -->
+    <section class="faq wrap" id="preguntas" aria-labelledby="faq-h">
+      <div class="faq__row faq__row--head"><h2 id="faq-h">Lo que todos preguntan</h2></div>
+      <div class="faq__row"><h3>¿Necesito fotos profesionales?</h3><p data-t="faq1">Ayudan, pero no son obligatorias. Trabajo con lo que tenés y, si hace falta, te digo qué conviene fotografiar primero.</p></div>
+      <div class="faq__row"><h3>¿El dominio es mío?</h3><p>Sí. Se registra a tu nombre desde el primer día. Yo me encargo de la parte técnica.</p></div>
+      <div class="faq__row"><h3>¿Tengo que escribir los textos?</h3><p>No solo. Los armamos juntos a partir del cuestionario, y vos das el visto bueno final.</p></div>
+      <div class="faq__row"><h3>¿Cuántos cambios puedo pedir?</h3><p>Durante el proyecto, 2 rondas de ajustes. Después del lanzamiento, los que incluye el mantenimiento.</p></div>
+      <div class="faq__row"><h3>¿Y si dejo el mantenimiento?</h3><p>Te entrego todos los archivos de tu web para que la lleves donde quieras. Nadie queda atado.</p></div>
+      <div class="faq__row"><h3>¿Cuánto tarda?</h3><p>Unas 3 semanas desde que recibo tu cuestionario y tu material.</p></div>
+      <div class="faq__row"><h3>¿Trabajás solo en Rosario?</h3><p>Trabajo a distancia con negocios de todo el país. Las reuniones son por videollamada.</p></div>
+      <div class="faq__row"><h3>¿Y si no me gusta el diseño?</h3><p>Para eso está el primer paso: llegamos al diseño con todo acordado. Y las rondas de ajustes están para afinarlo juntos.</p></div>
+    </section>
 
-  <!-- MEDIDAS -->
-  <section class="medidas" id="medidas" aria-labelledby="h-medidas">
-    <div class="medidas__head">
-      <h2 id="h-medidas" class="h2">Tres medidas,<br>una misma idea.</h2>
-      <p class="body">Que el espacio no sea el límite. Las tres se dibujan acá a la misma escala: cada cuadro es de 50 cm.</p>
-    </div>
+    <!-- CIERRE -->
+    <a class="cta field js-wa" href="https://wa.me/5493415773621" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+      <span class="cta__next">Respondé con un “me interesa”. Te mando un cuestionario corto y después el presupuesto cerrado con fechas. Tomo pocos proyectos por mes.</span>
+      <svg class="cta__arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg>
+      <span class="cta__word">Escribime</span>
+    </a>
+  </main>
 
-    <div class="medidas__stage">
-      <div class="switch" role="radiogroup" aria-label="Elegí un modelo">
-        <button type="button" role="radio" aria-checked="false" data-pick="270">270</button>
-        <button type="button" role="radio" aria-checked="true" data-pick="370">370</button>
-        <button type="button" role="radio" aria-checked="false" data-pick="470">470</button>
+  <footer class="foot field-ink">
+    <div class="wrap">
+      <div class="foot__top">
+        <p><span class="wordmark wordmark--small">EM.CO<sup>®</sup></span> estudio de diseño web</p>
+        <p>Emilia Coccaro, fundadora. Rosario, y a distancia con todo el país.</p>
+        <p><a class="js-wa" href="https://wa.me/5493415773621" target="_blank" rel="noopener">WhatsApp 341 577 3621</a></p>
+        <a href="#inicio">Volver arriba</a>
       </div>
-
-      <div class="plan">
-        <canvas class="water" data-water="plan" data-model="370" data-grid aria-hidden="true"></canvas>
-      </div>
-
-      <dl class="specs" aria-live="polite">
-        <div><dt>modelo</dt><dd class="specs__name">Mónaco <span data-spec="n">370</span></dd></div>
-        <div><dt>largo</dt><dd><span data-spec="L">3,70</span> m</dd></div>
-        <div><dt>ancho</dt><dd><span data-spec="W">2,06</span> m</dd></div>
-        <div><dt>interior</dt><dd><span data-spec="I">2,80 × 1,50</span> m</dd></div>
-        <div><dt>profundidad</dt><dd><span data-spec="D">70</span> cm</dd></div>
-        <div><dt>color</dt><dd>beige</dd></div>
-      </dl>
+      <p class="foot__credits">Fotos de los bocetos (no son trabajos de EM.CO®), de Wikimedia Commons: <a href="https://commons.wikimedia.org/w/index.php?curid=51511135">Harry G. Miller Residence</a>, Kvonachen, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=140413625">Steel framed house construction in Sherwood</a>, Kgbo, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=1985309">Backyardpool</a>, Vic Brincat, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=164735259">A dental chair in a dentist clinic</a>, Harrison Keely, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bright_and_modern_beauty_treatment_room.jpg">Bright and modern beauty treatment room</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=193969755">Kitchen area with wooden cabinets</a> y <a href="https://commons.wikimedia.org/wiki/File:Elegant_banquet_setup_for_wedding_reception_with_beautifully_arranged_tables_in_soft_lighting.jpg">Elegant banquet setup</a>, Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=61713768">Coffee shop counter</a>, Jazmin Quaynor, CC0.</p>
     </div>
-  </section>
+  </footer>
 
-  <!-- ¿ENTRA? -->
-  <section class="entra" id="entra" aria-labelledby="h-entra">
-    <div class="entra__text">
-      <h2 id="h-entra" class="h2">¿Entra en<br>tu espacio?</h2>
-      <p class="body">Medí el lugar donde la imaginás y cargalo acá. Te decimos qué Mónaco entra, dejando 50 cm alrededor para circular.</p>
+  <a class="wa-float js-wa" href="https://wa.me/5493415773621" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.5 2.5 0 0 0 1.7-1.2 2 2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+    <span>Escribime</span>
+  </a>
 
-      <form class="calc" novalidate>
-        <label>largo del espacio
-          <span class="field"><input type="number" inputmode="decimal" min="1" max="30" step="0.1" value="5" data-in="a" aria-describedby="calc-msg"><i>m</i></span>
-        </label>
-        <label>ancho del espacio
-          <span class="field"><input type="number" inputmode="decimal" min="1" max="30" step="0.1" value="3.5" data-in="b" aria-describedby="calc-msg"><i>m</i></span>
-        </label>
-      </form>
-
-      <p class="calc__msg" id="calc-msg" aria-live="polite"></p>
-      <a class="btn" href="#" data-calc-wa>
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.1c.3 1.9 2.2 4.2 4.6 5l1.3-1.2 1.9.9-.4 1.6c-3.6.4-7.9-3.3-8.3-7l1.5-.6 1 1.8z"/></svg>
-        mandar mis medidas
-      </a>
-    </div>
-
-    <figure class="entra__draw">
-      <svg class="patio" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="patio-t">
-        <title id="patio-t">Tu espacio dibujado a escala, con la Mónaco que entra.</title>
-        <defs>
-          <pattern id="baldosa" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" class="patio__joint"/></pattern>
-          <linearGradient id="agua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fdad6"/><stop offset="1" stop-color="#2f9fb3"/></linearGradient>
-        </defs>
-        <g data-patio></g>
-      </svg>
-    </figure>
-  </section>
-
-  <!-- CORTE: llega, se apoya, se llena -->
-  <section class="corte" aria-labelledby="h-corte">
-    <h2 id="h-corte" class="h2">Llega, se apoya,<br>se llena.</h2>
-
-    <figure class="corte__fig">
-      <svg viewBox="0 0 800 300" role="img" aria-labelledby="corte-t" class="corte__svg">
-        <title id="corte-t">Corte de una Mónaco apoyada sobre el piso, llenándose de agua hasta 70 centímetros.</title>
-        <defs>
-          <clipPath id="interior"><path d="M222 112 H578 V228 Q578 240 566 240 H234 Q222 240 222 228 Z"/></clipPath>
-          <linearGradient id="agua2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd3d0"/><stop offset="1" stop-color="#2a8fa6"/></linearGradient>
-        </defs>
-        <line x1="40" y1="252" x2="760" y2="252" class="c-ground"/>
-        <path d="M40 252 L60 270 M90 252 L110 270 M140 252 L160 270 M190 252 L210 270 M240 252 L260 270 M290 252 L310 270 M340 252 L360 270 M390 252 L410 270 M440 252 L460 270 M490 252 L510 270 M540 252 L560 270 M590 252 L610 270 M640 252 L660 270 M690 252 L710 270 M740 252 L760 270" class="c-hatch"/>
-        <g class="c-pool">
-          <path d="M206 96 H594 Q602 96 602 104 V244 Q602 252 594 252 H206 Q198 252 198 244 V104 Q198 96 206 96 Z" class="c-shell"/>
-          <path d="M222 112 H578 V228 Q578 240 566 240 H234 Q222 240 222 228 Z" class="c-in"/>
-          <g clip-path="url(#interior)">
-            <g class="c-water">
-              <path d="M200 132 Q250 124 300 132 T400 132 T500 132 T600 132 T700 132 T800 132 T900 132 V260 H200 Z" fill="url(#agua2)"/>
-            </g>
-          </g>
-        </g>
-        <g class="c-cota">
-          <line x1="640" y1="132" x2="640" y2="240"/>
-          <line x1="632" y1="132" x2="648" y2="132"/><line x1="632" y1="240" x2="648" y2="240"/>
-          <text x="656" y="192">70 cm</text>
-        </g>
-        <text x="400" y="290" class="c-label" text-anchor="middle">sin pozo · sin obra · sobre el piso que ya tenés</text>
-      </svg>
-    </figure>
-
-    <ol class="pasos">
-      <li><strong>La elegís.</strong> En el showroom o por WhatsApp, con las medidas de tu espacio.</li>
-      <li><strong>Te la llevamos.</strong> Llega entera de fábrica y la ubicamos donde va.</li>
-      <li><strong>La llenás.</strong> Y nosotros nos ocupamos del resto.</li>
-    </ol>
-  </section>
-
-  <!-- SHOWROOM -->
-  <section class="showroom" id="showroom" aria-labelledby="h-show">
-    <div class="showroom__water" aria-hidden="true"><canvas class="water" data-water="band" data-model="470" data-bleed></canvas></div>
-    <div class="showroom__card">
-      <h2 id="h-show" class="h2">Vení a verla<br>con agua.</h2>
-      <p class="body">Las tres medidas están armadas en el showroom, para que te des una idea real del tamaño antes de decidir.</p>
-      <p class="addr">Blas Parera 3375, Olivos<br><span>Buenos Aires</span></p>
-      <div class="actions">
-        <a class="btn" href="https://wa.me/5491123008341?text=Hola%21%20Quiero%20coordinar%20una%20visita%20al%20showroom%20de%20M%C3%B3naco." data-wa>coordinar visita</a>
-        <a class="link" href="https://www.google.com/maps/search/?api=1&query=Blas+Parera+3375+Olivos" target="_blank" rel="noopener">cómo llegar</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- PREGUNTAS -->
-  <section class="faq" aria-labelledby="h-faq">
-    <h2 id="h-faq" class="h2">Lo que todos<br>preguntan.</h2>
-    <div class="faq__list">
-      <details>
-        <summary>¿Hace falta obra?</summary>
-        <p>No. No se cava ni se construye: se apoya sobre una superficie firme y nivelada, como un patio, un deck o una terraza preparada para el peso del agua.</p>
-      </details>
-      <details>
-        <summary>¿Cuál me conviene?</summary>
-        <p>Depende del lugar que tengas. Probá el cálculo de más arriba o mandanos las medidas de tu espacio por WhatsApp y te asesoramos.</p>
-      </details>
-      <details>
-        <summary>¿Puedo verla antes de comprar?</summary>
-        <p>Sí. Las tres medidas están en el showroom de Olivos. Escribinos para coordinar la visita.</p>
-      </details>
-      <details>
-        <summary>¿Llegan a mi zona? ¿Hay cuotas?</summary>
-        <p>Consultanos por WhatsApp: te pasamos las promociones vigentes y el costo de envío a tu zona.</p>
-      </details>
-    </div>
-  </section>
-</main>
-
-<footer class="foot">
-  <p class="brand brand--lg">MONACO</p>
-  <p class="foot__line">Minipiscinas de diseño · Blas Parera 3375, Olivos · <a href="https://www.instagram.com/minipiscinasmonaco/" target="_blank" rel="noopener">@minipiscinasmonaco</a></p>
-  <p class="foot__note">Muestra de diseño hecha por EM.CO® para Minipiscinas Mónaco. No es el sitio oficial.</p>
-</footer>
-
-<a class="wa-float" href="https://wa.me/5491123008341?text=Hola%21%20Vi%20la%20web%20de%20M%C3%B3naco%20y%20quiero%20cotizar%20una%20minipiscina." aria-label="Escribir por WhatsApp" data-wa>
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.1c.3 1.9 2.2 4.2 4.6 5l1.3-1.2 1.9.9-.4 1.6c-3.6.4-7.9-3.3-8.3-7l1.5-.6 1 1.8z"/></svg>
-</a>
-
-<script src="water.js"></script>
-<script src="main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
